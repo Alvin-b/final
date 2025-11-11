@@ -1,0 +1,16 @@
+Flask==2.3.0
+Flask-SQLAlchemy==3.0.5
+Flask-JWT-Extended==4.4.4
+Flask-CORS==4.0.0
+Flask-Migrate==4.0.4
+python-dotenv==1.0.0
+requests==2.31.0
+routeros==1.0.8
+pyradius==2.1
+psycopg2-binary==2.9.6
+cryptography==40.0.2
+Werkzeug==2.3.0
+WTForms==3.0.1
+email-validator==2.0.0
+python-dateutil==2.8.2
+gunicorn==20.1.0
